@@ -1,0 +1,86 @@
+{
+  "1": {
+    "feedback_id": "1",
+    "customer_id": "10",
+    "sales_order_id": "12",
+    "product_id": "22",
+    "rating": 2,
+    "feedback_type": "packaging",
+    "comments": "",
+    "status": "addressed",
+    "created_at": "2025-05-20T03:56:13",
+    "updated_at": "2025-11-19T21:51:44"
+  },
+  "2": {
+    "feedback_id": "2",
+    "customer_id": "11",
+    "sales_order_id": "15",
+    "product_id": "26",
+    "rating": 3,
+    "feedback_type": "delivery_speed",
+    "comments": "",
+    "status": "reviewed",
+    "created_at": "2025-10-17T20:58:09",
+    "updated_at": "2025-11-22T03:30:24"
+  },
+  "3": {
+    "feedback_id": "3",
+    "customer_id": "24",
+    "sales_order_id": "30",
+    "product_id": "2",
+    "rating": 5,
+    "feedback_type": "overall_experience",
+    "comments": "",
+    "status": "reviewed",
+    "created_at": "2024-12-03T23:37:58",
+    "updated_at": "2025-01-17T06:24:27"
+  },
+  "4": {
+    "feedback_id": "4",
+    "customer_id": "24",
+    "sales_order_id": "32",
+    "product_id": "19",
+    "rating": 5,
+    "feedback_type": "product_quality",
+    "comments": "",
+    "status": "pending_review",
+    "created_at": "2023-06-01T08:42:55",
+    "updated_at": "2024-05-10T20:02:48"
+  },
+  "5": {
+    "feedback_id": "5",
+    "customer_id": "25",
+    "sales_order_id": "33",
+    "product_id": "10",
+    "rating": 1,
+    "feedback_type": "delivery_speed",
+    "comments": "",
+    "status": "addressed",
+    "created_at": "2023-01-04T09:54:29",
+    "updated_at": "2024-06-17T16:37:25"
+  },
+  "6": {
+    "feedback_id": "6",
+    "customer_id": "26",
+    "sales_order_id": "35",
+    "product_id": "6",
+    "rating": 1,
+    "feedback_type": "overall_experience",
+    "comments": "",
+    "status": "addressed",
+    "created_at": "2024-07-05T16:32:26",
+    "updated_at": "2025-11-09T20:50:27"
+  },
+  "7": {
+    "feedback_id": "7",
+    "customer_id": "60",
+    "sales_order_id": "74",
+    "product_id": "9",
+    "rating": 2,
+    "feedback_type": "product_quality",
+    "comments": "",
+    "status": "reviewed",
+    "created_at": "2024-03-29T13:56:10",
+    "updated_at": "2025-05-28T23:37:42"
+  }
+}

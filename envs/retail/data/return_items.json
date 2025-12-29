@@ -1,0 +1,178 @@
+{
+  "1": {
+    "return_item_id": "1",
+    "return_id": "1",
+    "product_id": "4",
+    "quantity": 1,
+    "condition": "defective",
+    "created_at": "2025-02-28T16:01:26"
+  },
+  "2": {
+    "return_item_id": "2",
+    "return_id": "2",
+    "product_id": "38",
+    "quantity": 5,
+    "condition": "opened",
+    "created_at": "2025-12-10T16:50:01"
+  },
+  "3": {
+    "return_item_id": "3",
+    "return_id": "3",
+    "product_id": "22",
+    "quantity": 3,
+    "condition": "damaged",
+    "created_at": "2023-09-27T18:09:04"
+  },
+  "4": {
+    "return_item_id": "4",
+    "return_id": "4",
+    "product_id": "29",
+    "quantity": 1,
+    "condition": "defective",
+    "created_at": "2023-06-10T20:46:17"
+  },
+  "5": {
+    "return_item_id": "5",
+    "return_id": "4",
+    "product_id": "22",
+    "quantity": 3,
+    "condition": "defective",
+    "created_at": "2025-10-18T10:11:23"
+  },
+  "6": {
+    "return_item_id": "6",
+    "return_id": "4",
+    "product_id": "41",
+    "quantity": 1,
+    "condition": "opened",
+    "created_at": "2025-07-30T15:18:41"
+  },
+  "7": {
+    "return_item_id": "7",
+    "return_id": "5",
+    "product_id": "3",
+    "quantity": 1,
+    "condition": "unopened",
+    "created_at": "2025-02-22T02:35:14"
+  },
+  "8": {
+    "return_item_id": "8",
+    "return_id": "5",
+    "product_id": "5",
+    "quantity": 2,
+    "condition": "damaged",
+    "created_at": "2024-10-12T08:57:10"
+  },
+  "9": {
+    "return_item_id": "9",
+    "return_id": "6",
+    "product_id": "17",
+    "quantity": 2,
+    "condition": "damaged",
+    "created_at": "2024-03-01T00:23:37"
+  },
+  "10": {
+    "return_item_id": "10",
+    "return_id": "7",
+    "product_id": "10",
+    "quantity": 4,
+    "condition": "damaged",
+    "created_at": "2024-06-16T14:42:09"
+  },
+  "11": {
+    "return_item_id": "11",
+    "return_id": "7",
+    "product_id": "4",
+    "quantity": 5,
+    "condition": "defective",
+    "created_at": "2024-12-04T11:18:41"
+  },
+  "12": {
+    "return_item_id": "12",
+    "return_id": "7",
+    "product_id": "32",
+    "quantity": 4,
+    "condition": "opened",
+    "created_at": "2023-07-27T04:27:44"
+  },
+  "13": {
+    "return_item_id": "13",
+    "return_id": "8",
+    "product_id": "6",
+    "quantity": 1,
+    "condition": "opened",
+    "created_at": "2024-10-03T04:15:59"
+  },
+  "14": {
+    "return_item_id": "14",
+    "return_id": "9",
+    "product_id": "8",
+    "quantity": 2,
+    "condition": "defective",
+    "created_at": "2024-04-09T08:17:21"
+  },
+  "15": {
+    "return_item_id": "15",
+    "return_id": "9",
+    "product_id": "10",
+    "quantity": 1,
+    "condition": "unopened",
+    "created_at": "2025-04-30T23:41:12"
+  },
+  "16": {
+    "return_item_id": "16",
+    "return_id": "9",
+    "product_id": "29",
+    "quantity": 1,
+    "condition": "defective",
+    "created_at": "2025-05-09T23:00:59"
+  },
+  "17": {
+    "return_item_id": "17",
+    "return_id": "10",
+    "product_id": "38",
+    "quantity": 1,
+    "condition": "unopened",
+    "created_at": "2023-11-09T01:41:16"
+  },
+  "18": {
+    "return_item_id": "18",
+    "return_id": "10",
+    "product_id": "37",
+    "quantity": 5,
+    "condition": "opened",
+    "created_at": "2025-08-27T14:39:15"
+  },
+  "19": {
+    "return_item_id": "19",
+    "return_id": "10",
+    "product_id": "7",
+    "quantity": 1,
+    "condition": "defective",
+    "created_at": "2025-12-02T14:43:28"
+  },
+  "20": {
+    "return_item_id": "20",
+    "return_id": "11",
+    "product_id": "4",
+    "quantity": 3,
+    "condition": "damaged",
+    "created_at": "2025-11-10T11:54:32"
+  },
+  "21": {
+    "return_item_id": "21",
+    "return_id": "11",
+    "product_id": "33",
+    "quantity": 4,
+    "condition": "opened",
+    "created_at": "2025-10-06T20:58:37"
+  },
+  "22": {
+    "return_item_id": "22",
+    "return_id": "12",
+    "product_id": "9",
+    "quantity": 2,
+    "condition": "unopened",
+    "created_at": "2025-02-21T18:30:32"
+  }
+}
